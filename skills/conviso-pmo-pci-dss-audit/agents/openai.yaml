@@ -1,0 +1,4 @@
+version: 1
+display_name: "Conviso PMO PCI DSS Audit"
+short_description: "Create the full PCI DSS audit schedule (11 or 12 Audit projects) in Conviso Platform via the Conviso MCP."
+default_prompt: "Create the PCI DSS audit schedule for a client: collect inputs, preview the timeline, and create the projects only after explicit approval."
