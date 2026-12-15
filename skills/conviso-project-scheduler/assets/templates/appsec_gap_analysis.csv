@@ -1,0 +1,3 @@
+step_id,name,type_id,duration,unit,anchor,hours,requirements,tags,goal,scope
+kickoff,KickOff & Scope Statement,43,5,business_days,start,1,1557;1740,{client_slug}_{year};gap-analysis_{year};{quarter},AppSec Gap Analysis for {client}.,{scope}
+execution,Gap Analysis Execution,43,10,business_days,after:kickoff,{gap_hours},1604,{client_slug}_{year};gap-analysis_{year};{quarter},Technical execution of the AppSec Gap Analysis for {client}.,{scope}

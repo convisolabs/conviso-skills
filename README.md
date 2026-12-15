@@ -30,6 +30,7 @@ Install a single skill:
 npx skills add https://github.com/convisolabs/conviso-skills --skill conviso-vuln-remediator
 npx skills add https://github.com/convisolabs/conviso-skills --skill conviso-vuln-assignee-manager
 npx skills add https://github.com/convisolabs/conviso-skills --skill conviso-asset-risk-parametrizer
+npx skills add https://github.com/convisolabs/conviso-skills --skill conviso-project-scheduler
 ```
 
 Note: skills.sh listing is driven by installs/usage telemetry, so publishing these commands helps discovery in the marketplace.
@@ -63,6 +64,7 @@ Skills provide:
 - `skills/conviso-vuln-remediator/`: triage + remediation with `preview-first` and explicit `apply`.
 - `skills/conviso-vuln-assignee-manager/`: mapping-based ownership assignment for vulnerabilities.
 - `skills/conviso-asset-risk-parametrizer/`: policy-based asset metadata normalization for risk scoring.
+- `skills/conviso-project-scheduler/`: template-based project scheduling (business-day calendars, dependencies, hours, requirements and tags) with preview-first creation.
 
 ## Prerequisites
 

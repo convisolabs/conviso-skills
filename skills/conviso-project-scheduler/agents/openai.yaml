@@ -1,0 +1,4 @@
+version: 1
+display_name: "Conviso Project Scheduler"
+short_description: "Create a full schedule of Conviso Platform projects from a reusable template."
+default_prompt: "Generate a project schedule plan from a template, validate it, and preview the projects before creating them."

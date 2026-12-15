@@ -1,0 +1,6 @@
+Example scope (synthetic data)
+
+- Application: https://app.example.com
+- Environment: staging
+- Access profiles: administrator and regular user
+- Out of scope: third-party services
