@@ -1,4 +1,0 @@
-version: 1
-display_name: "Conviso PMO AppSec Gap Analysis"
-short_description: "Create the 2 AppSec Gap Analysis projects (KickOff & Scope Statement + Execution) in Conviso Platform via the Conviso MCP."
-default_prompt: "Create the AppSec Gap Analysis projects for a deal: collect scope and hours, preview the timeline, and create the projects only after explicit approval."
