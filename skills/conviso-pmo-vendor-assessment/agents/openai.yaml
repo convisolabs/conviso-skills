@@ -1,4 +1,0 @@
-version: 1
-display_name: "Conviso PMO Vendor Assessment"
-short_description: "Create the full Vendor Assessment schedule (10 projects) in Conviso Platform via the Conviso MCP."
-default_prompt: "Create the Vendor Assessment schedule for a supplier system: collect inputs, preview the timeline, and create the projects only after explicit approval."
