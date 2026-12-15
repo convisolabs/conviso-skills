@@ -1,6 +1,0 @@
-Escopo de exemplo (dados fictícios)
-
-- Aplicação: https://app.exemplo.com
-- Ambiente: homologação
-- Perfis de acesso: administrador e usuário comum
-- Fora do escopo: serviços de terceiros
